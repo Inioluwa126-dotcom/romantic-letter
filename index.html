@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Love Letter 💜</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Landing Page -->
+  <div id="landing" class="page">
+    <div class="greeting" id="greetingText"></div>
+    <div class="heart-frame">
+      <div class="heart-shape"></div>
+      <button id="openLetterBtn">Open Letter 💌</button>
+    </div>
+  </div>
+
+  <!-- Love Letter Scroll -->
+  <div id="letter" class="page hidden">
+    <audio id="bgMusic" loop>
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="scroll-container">
+      <div class="letter-page active">
+        <p><b>My Love,</b><br><br>
+        Today marks one year since we started this beautiful journey together—and I still can't fully express how grateful I am for every moment with you. In just 365 days, you've managed to turn my world into something brighter, softer, and more meaningful than I ever imagined.<br><br>
+        From the very first message to the late-night talks, from the silly laughs to the deep conversations, every moment with you has been special.</p>
+      </div>
+
+      <div class="letter-page">
+        <p>You’ve become more than just my girlfriend—you’re my peace, my light, my safe place. I look back and realize how much I’ve grown just by loving you and being loved by you.<br><br>
+        I know life isn’t always perfect. We’ve had our ups and downs. We’ve disagreed, been quiet, even confused at times. But we always find our way back to each other. And that’s what real love is—choosing one another, over and over again, even on hard days.</p>
+      </div>
+
+      <div class="letter-page">
+        <p>Thank you for being mine.<br>
+        Thank you for staying.<br>
+        Thank you for loving me in ways I never thought possible.<br><br>
+        Here’s to us—our memories, our moments, and our forever.<br>
+        Happy One Year, my love.<br><br>
+        <b>Forever Yours,<br>INIOLUWA 💗</b></p>
+        <button id="sendHeartBtn">Send Inioluwa a heart back 💕</button>
+      </div>
+    </div>
+
+    <div class="nav-buttons">
+      <button id="prevBtn">⬅️</button>
+      <button id="nextBtn">➡️</button>
+    </div>
+  </div>
+
+  <canvas id="petalCanvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>

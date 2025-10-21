@@ -1,0 +1,123 @@
+/* 🌸 General Page Styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Dancing Script', cursive;
+  background: linear-gradient(135deg, #6a0dad, #b565c0);
+  overflow: hidden;
+  color: #fff;
+}
+
+/* Centered Layout for Pages */
+.page {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 1s ease;
+}
+
+.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Greeting Text */
+.greeting {
+  font-size: 2rem;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+  margin-bottom: 20px;
+}
+
+/* Heart Frame */
+.heart-frame {
+  position: relative;
+  text-align: center;
+}
+
+.heart-shape {
+  width: 200px;
+  height: 180px;
+  background-color: #ff69b4;
+  position: relative;
+  transform: rotate(-45deg);
+  margin-bottom: 40px;
+  box-shadow: 0 0 30px rgba(255, 105, 180, 0.8);
+  animation: pulse 2s infinite;
+}
+
+.heart-shape::before,
+.heart-shape::after {
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-color: #ff69b4;
+}
+
+.heart-shape::before { top: -100px; left: 0; }
+.heart-shape::after { left: 100px; top: 0; }
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1) rotate(-45deg); }
+  50% { transform: scale(1.1) rotate(-45deg); }
+}
+
+/* Button */
+button {
+  background-color: #fff;
+  color: #b565c0;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+button:hover {
+  background-color: #ffb6c1;
+}
+
+/* Letter Scroll View */
+.scroll-container {
+  max-width: 85%;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.2);
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+
+.letter-page {
+  display: none;
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.letter-page.active {
+  display: block;
+}
+
+/* Navigation Buttons */
+.nav-buttons {
+  position: absolute;
+  bottom: 30px;
+  display: flex;
+  gap: 20px;
+}
+
+/* Floating Petals */
+canvas {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
